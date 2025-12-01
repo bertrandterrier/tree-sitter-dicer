@@ -1,0 +1,9 @@
+# Node.js dependencies (if using JS bindings)
+node_modules/
+
+# Build artifacts from Tree-sitter CLI
+build/
+*.o
+
+# Misc
+tags
