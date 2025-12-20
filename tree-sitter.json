@@ -1,0 +1,46 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "dicer",
+      "camelcase": "DicerLang",
+      "title": "Dicer",
+      "scope": "source.dicer",
+      "file-types": [
+        "dcr-cdx",
+        "dcr-sheet",
+        "dcr-sys",
+        "dcr-tmpl",
+        "dice",
+        "dcr-game",
+        "dcr"
+      ],
+      "injection-regex": "^dicer$",
+      "class-name": "TreeSitterDicer"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "GPLv2",
+    "description": "Process-enforcable expressions language (PEEL) and DSL for dice-brased tabletop events",
+    "authors": [
+      {
+        "name": "Immanuel Stemmert",
+        "email": "bertrandterrier@devmule.net",
+        "url": "https://devmule.net/"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/bertrandterrier/tree-sitter-dicer"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
